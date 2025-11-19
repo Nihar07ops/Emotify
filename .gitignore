@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.h5
+data/
+model/
+.env
+*.npy
+*.jpg
+*.png
+.DS_Store
+.cache
