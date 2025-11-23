@@ -1,12 +1,67 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model files (large)
 *.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pb
+*.onnx
+
+# Data files (large)
+Data/
 data/
-model/
-.env
 *.npy
+*.npz
+*.csv
+*.parquet
+
+# Environment variables
+.env
+.env.local
+
+# Images (temporary)
 *.jpg
+*.jpeg
 *.png
+*.gif
+*.webp
+webcam_*.jpg
+temp_*.jpg
+*_face.jpg
+*_processed.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
-.cache
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.cache/
+.streamlit/
+
+# Logs
+*.log
+logs/
+model/training_log.csv
+model/training_history.png
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
