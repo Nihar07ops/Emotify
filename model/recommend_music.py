@@ -1,8 +1,12 @@
+import os
+
 import spotipy
+from dotenv import load_dotenv
 from spotipy.oauth2 import SpotifyClientCredentials
 
-client_id = 'ff0aed6652ea4babb9d16cb6b6c438c9'
-client_secret = '64e24c73db8b4c43bc9a94180b409c81'
+load_dotenv()
+client_id = os.environ["SPOTIFY_CLIENT_ID"]
+client_secret = os.environ["SPOTIFY_CLIENT_SECRET"]
 
 sp = spotipy.Spotify(auth_manager=SpotifyClientCredentials(client_id=client_id, client_secret=client_secret))
 
